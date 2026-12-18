@@ -80,7 +80,7 @@ Imagine a city where every road, hospital, market, and university is intelligent
 **1. Clone the project**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/CityLink.git
+git clone https://github.com/sheikhzahra12345/CityLink.git
 ```
 
 **2. Open in VS Code**
@@ -202,7 +202,7 @@ From connecting roads to finding emergency routes, every algorithm contributes t
 **IDE:** Visual Studio Code  
 **Project Type:** Individual Academic Project
 
-**Developer:** YOUR NAME
+**Developer:** Zahra Nisar
 
 ---
 
